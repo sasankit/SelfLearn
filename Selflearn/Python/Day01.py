@@ -40,3 +40,18 @@
 #typecasting
 
 #num1 = int(input("Enter a number: "))
+price = "24.50"
+quantity = "6"
+price = float(price)
+quantity = int(quantity)
+print(price * quantity )
+
+import math as m
+total_records = 1037
+maxbatch_count = 100
+completed_records = total_records // maxbatch_count
+remaining_records = total_records % maxbatch_count
+num_batchrequired = total_records / maxbatch_count
+num_batchrequired = m.ceil(num_batchrequired)
+
+print(f"The total number of completed records : {completed_records},       total number of remaining records : {remaining_records}       Total num of required : {num_batchrequired}")
