@@ -137,6 +137,31 @@
 #Dictionaries:
 # Key Value Pairs
 
+student = {
+'name' : 'Tom',
+'age' : 30,
+# 'course' : ["Science","math"]
+
+}
+print(len(student))
+
+# student['phone'] = '123456'
+# print(student)
+# # print(student.get('ages',"item not found")) #get method to retrieve the item from the dict
+
+# #update method - to update the multiple item in the dictionaries
+
+# student.update({'name':"Jerry", 'age': 32})
+# print(student)
+
+# del student['phone'] #to delete the key
+# print(student)
+
+#items() - method to retreive both key and value from the dict.
+# for i,j in student.items():
+#     print("{0}: {1}".format(i,j))
+
+
 
 # WAP to give you the character when you type a number
 # if input is 1234. output should be one two three four

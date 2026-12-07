@@ -19,15 +19,12 @@
 
  #Exercise:  price of house is 1million, if the buyer has good credit , they put down only 10% else 20%
 
-# good_credit = False
-# cost = 1000000
-
-# if good_credit:
-#     downpayment = int(cost * 0.10)
-#     print(f"Your downpayment is {downpayment} $")
+# has_goodcredit = True
+# capital = 1000000
+# if has_goodcredit:
+#     print(f"Your downpayment is {0.10 * capital} $")
 # else:
-#     downpayment = int(cost * 0.20)
-#     print("Your downpayment is {} $".format(downpayment))
+#     print(f"Your downpayment is {0.20* capital} $")
 
 
 #Comparison Operators
@@ -210,7 +207,7 @@
 # **
 # **
 
-num = [5,2,5,2,2]
+# num = [5,2,5,2,2]
 # for i in num:
 #     print(i * "*")
 
@@ -221,3 +218,102 @@ num = [5,2,5,2,2]
 #     print(output)
 
 
+# age = 25
+# salary = 45000
+# country = "Germany"
+
+# if age >= 18 and age <= 60 and salary >= 30000 and country in {"Germany", "France"}:
+# 	print("Eligible")
+# else:
+#     print("Not Eligible")
+
+
+# for i in range(2,10,2):
+#     print(i)
+
+# numbers = [10, 15, 20, 25, 30]
+
+# total = 0
+
+# for num in numbers:
+#     print(num % 2)
+#     if num % 2 == 0:
+#         total = total + num
+
+# print(total)
+
+# Write Python code to:
+# - Create an empty list called valid_transactions.
+# - Iterate through the transactions.
+# - Store only amounts greater than zero in the new list.
+# - Calculate the total of valid transactions.
+# - Print the cleaned list, the count of valid transactions and the total amount.
+
+# SOlution:
+
+# transactions = [120, -50, 300, 0, 450, -20, 150]
+# valid_transactions = []
+# total = 0
+# for i in transactions:
+#     if i > 0:
+#         valid_transactions.append(i)
+#         total += i
+# print(f"Clean list: {valid_transactions}, count: {len(valid_transactions)}, total: {total}")
+
+
+#********************************************************
+#*********************************************************
+
+# Write Python code to:
+# - Iterate through all employee records.
+# - Identify employees who are active and earn at least 50,000.
+# - Store the names of qualifying employees in a new list.
+# - Calculate their combined salary.
+# - Print the qualifying employee names, their count and their combined salary.
+# employees = [
+#     {"name": "Alice", "salary": 55000, "active": True},
+#     {"name": "Bob", "salary": 35000, "active": False},
+#     {"name": "Charlie", "salary": 70000, "active": True},
+#     {"name": "David", "salary": 40000, "active": True},
+#     {"name": "Emma", "salary": 60000, "active": False}
+# ]
+
+# new_list = list()
+# salary = 0
+# for i in employees:
+#     if i['active'] == True and i['salary'] >= 50000:
+#         new_list.append(i['name'])
+#         salary += i['salary']
+        
+# print(f"names: {new_list}, count: {len(new_list)}, combined salary: {salary}")
+
+
+#*********************************
+
+
+
+# Write Python code that:
+# - Ignores transactions with an amount less than or equal to zero.
+# - Ensures that each transaction ID is processed only once.
+# - Stores the valid, unique transaction IDs in a suitable data structure.
+# - Calculates the total amount of valid, unique transactions.
+# - Prints the IDs, transaction count and total amount.
+
+transactions = [
+    {"id": 101, "amount": 200},
+    {"id": 102, "amount": -50},
+    {"id": 103, "amount": 300},
+    {"id": 101, "amount": 200},
+    {"id": 104, "amount": 0},
+    {"id": 105, "amount": 150}
+]
+
+
+for i in transactions:
+    newset = set(i['id'])
+    
+    if i['amount'] > 0:
+        print("nothing")
+print(newset)       
+
+        
