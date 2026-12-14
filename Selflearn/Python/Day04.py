@@ -299,21 +299,25 @@
 # - Calculates the total amount of valid, unique transactions.
 # - Prints the IDs, transaction count and total amount.
 
-transactions = [
-    {"id": 101, "amount": 200},
-    {"id": 102, "amount": -50},
-    {"id": 103, "amount": 300},
-    {"id": 101, "amount": 200},
-    {"id": 104, "amount": 0},
-    {"id": 105, "amount": 150}
-]
+# transactions = [
+#     {"id": 101, "amount": 200},
+#     {"id": 102, "amount": -50},
+#     {"id": 103, "amount": 300},
+#     {"id": 101, "amount": 200},
+#     {"id": 104, "amount": 0},
+#     {"id": 105, "amount": 150}
+# ]
 
 
-for i in transactions:
-    newset = set(i['id'])
-    
-    if i['amount'] > 0:
-        print("nothing")
-print(newset)       
+# valid_id = set()
+# total = 0
+# for i in transactions:
+#     if i['amount'] > 0 and i["id"] not in valid_id:
+#         valid_id.add(i["id"])
+#         total += i["amount"]
+# print(valid_id,len(valid_id),total)
 
         
+
+
+

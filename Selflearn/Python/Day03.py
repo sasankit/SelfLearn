@@ -137,13 +137,13 @@
 #Dictionaries:
 # Key Value Pairs
 
-student = {
-'name' : 'Tom',
-'age' : 30,
-# 'course' : ["Science","math"]
+# student = {
+# 'name' : 'Tom',
+# 'age' : 30,
+# # 'course' : ["Science","math"]
 
-}
-print(len(student))
+# }
+# print(len(student))
 
 # student['phone'] = '123456'
 # print(student)
@@ -199,13 +199,13 @@ print(len(student))
 # print(response)
     
 
-# ch = "mississippi"
-# count = {}
-# for i in ch:
-#   count[i] = count.get(i,0) + 1
-# repeat = max(count, key=count.get)
-# print(count)
-# print(repeat)    
+ch = "mississippi"
+count = {}
+for i in ch:
+  count[i] = count.get(i,0) + 1
+repeat = max(count, key=count.get)
+print(count)
+print(repeat)    
 
 # original = {"a": 1, "b": 2, "c": 1}
 # inverted = {}
